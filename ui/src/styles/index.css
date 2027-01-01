@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@import "@fontsource-variable/schibsted-grotesk";
+
+@theme {
+  --font-sans: "Schibsted Grotesk Variable", system-ui, sans-serif;
+
+  /* Brand */
+  --color-navy: #0b3048; /* headers, cards, sidebar, main text */
+  --color-cream: #f2f0e9; /* page background, text on navy */
+  --color-lime: #b9f12f; /* buttons, active states, highlights; never text on cream */
+
+  /* Supporting tints */
+  --color-navy-light: #1b4a66; /* hover, selected and dividers on navy */
+  --color-navy-muted: #42596a; /* secondary text on cream */
+  --color-cream-muted: #bdc8cc; /* secondary text on navy */
+  --color-line: #cfcdc2; /* dividers on cream */
+  --color-alert: #a4261d;
+  --color-alert-on-navy: #ffb4a8;
+
+  /* Chart colours for options that are not recommended */
+  --color-option-1: var(--color-cream);
+  --color-option-2: #6fa8c9;
+  --color-option-3: #d39a55;
+  --color-option-4: #b59ad6;
+}
+
+@layer base {
+  body {
+    @apply bg-cream font-sans text-navy antialiased;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-navy);
+    outline-offset: 2px;
+  }
+  .on-navy :focus-visible {
+    outline-color: var(--color-lime);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

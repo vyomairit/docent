@@ -1,0 +1,17 @@
+.git
+.gitignore
+.gitattributes
+.dockerignore
+.DS_Store
+.env*
+.venv
+**/__pycache__
+*.md
+Dockerfile
+docker-compose.yml
+data
+docs
+evals
+logs
+tests
+ui

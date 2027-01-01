@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+docs/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+
+# Vector store data
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+logs
+
+# React UI
+node_modules/
